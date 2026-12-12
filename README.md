@@ -1,4 +1,4 @@
-[![이건호 포트폴리오](https://geonho1101.github.io/assets/images/portfolio-og.png)](https://geonho1101.github.io/)
+[![이건호 포트폴리오](https://geonho1101.github.io/assets/images/portfolio-og.png?v=4)](https://geonho1101.github.io/)
 
 ## 이건호
 
