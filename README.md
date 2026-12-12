@@ -1,11 +1,9 @@
-[![이건호 포트폴리오](https://geonho1101.github.io/assets/images/portfolio-og.png?v=5)](https://geonho1101.github.io/)
+<p align="center"><a href="https://geonho1101.github.io/"><picture><source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="project-cards/mobile-header-dark.png"><source media="(max-width: 680px)" srcset="project-cards/mobile-header-light.png"><source media="(prefers-color-scheme: dark)" srcset="project-cards/header-dark.png"><img width="100%" src="project-cards/header-light.png" alt="이건호 | Game & App Developer · 의료 교육용 VR 개발 경력 3년 2개월 · AI를 활용해 게임과 앱을 기획하고 출시합니다. 포트폴리오"></picture></a></p>
 
-## 이건호
+<p align="center"><a href="https://store.steampowered.com/app/5464180/Night_Study_Korean_Ghost_Stories/"><picture><source media="(prefers-color-scheme: dark)" srcset="project-cards/night-study-dark.webp"><img width="412" src="project-cards/night-study-light.webp" alt="나혼자 학교에 잠들었다 · 1.44MB 게임개발 공모전 특별상 · Steam"></picture></a> &nbsp; <a href="https://geonho1101.github.io/boar-alert/"><picture><source media="(prefers-color-scheme: dark)" srcset="project-cards/boar-alert-dark.webp"><img width="412" src="project-cards/boar-alert-light.webp" alt="멧돼지가 나타났다 · 가짜게임개발자 1위 · 1인 개발 · 5시간 30분 · 바로 플레이"></picture></a></p>
 
-AI를 활용해 게임과 앱을 기획하고 출시합니다.
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.kmagpie.MonBreak"><picture><source media="(prefers-color-scheme: dark)" srcset="project-cards/monbreak-dark.webp"><img width="412" src="project-cards/monbreak-light.webp" alt="MonBreak · 공을 튕겨 적을 맞히는 모바일 액션 게임 · Google Play"></picture></a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.kmagpie.dailyxptodo"><picture><source media="(prefers-color-scheme: dark)" srcset="project-cards/daily-xp-dark.webp"><img width="412" src="project-cards/daily-xp-light.webp" alt="Daily XP Todo · 할 일을 완료할 때마다 경험치가 쌓이는 앱 · Google Play"></picture></a></p>
 
-- Unity · C# · Kotlin · Android Studio
-- Codex · Unity MCP
-- Mobile · PC · WebGL · Meta Quest
-- [포트폴리오](https://geonho1101.github.io/?v=3)
-- [이메일](mailto:lewlew123rnrmf@gmail.com)
+<p align="center"><a href="https://www.kmagpie.com/"><picture><source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="project-cards/mobile-more-dark.png"><source media="(max-width: 680px)" srcset="project-cards/mobile-more-light.png"><source media="(prefers-color-scheme: dark)" srcset="project-cards/more-dark.png"><img width="100%" src="project-cards/more-light.png" alt="Unity · C# · Kotlin · Android Studio | K-magpie에서 다른 프로젝트 보기"></picture></a></p>
+
+[이메일](mailto:lewlew123rnrmf@gmail.com)
